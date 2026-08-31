@@ -18,7 +18,7 @@ Healthcare Patient Dataset
 
 ## Dashboard
 
-![Healthcare Patient Insights Dashboard](Healthcare_Patient_Insights.png)
+![Healthcare Patient Insights Dashboard](blob:https://public.tableau.com/bd59a33b-ee8c-436e-9514-1cf8a0446d6f)
 
 ## Key Performance Indicators
 
