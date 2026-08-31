@@ -18,8 +18,7 @@ Healthcare Patient Dataset
 
 ## Dashboard
 
-![Healthcare Patient Insights Dashboard](blob:https://public.tableau.com/bd59a33b-ee8c-436e-9514-1cf8a0446d6f)
-
+![Healthcare Patient Insights Dashboard](Healthcare Patient Insights.png)
 ## Key Performance Indicators
 
 - Total Patient Records: 55,500
